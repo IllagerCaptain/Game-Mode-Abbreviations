@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "game_mode_abbreviations",
+	"version": "${version}",
+	"name": "Game-Mode-Abbreviations",
+	"description": "Adds back the pre-1.13 abbreviations for /gamemode.",
+	"authors": [
+		"IllagerCaptain"
+	],
+	"contact": {
+		"issues": "https://github.com/IllagerCaptain/Game-Mode-Abbreviations/issues",
+		"sources": "https://github.com/IllagerCaptain/Game-Mode-Abbreviations"
+	},
+	"license": "CC-BY-NC-SA-4.0",
+	"icon": "assets/game_mode_abbreviations/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"illagercaptain.game_mode_abbreviations.GameModeAbbreviations"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": ">=0.75.2+1.19.4"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.modrinth": "https://modrinth.com/project/game-mode-abbreviations"
+			}
+		}
+	}
+}
